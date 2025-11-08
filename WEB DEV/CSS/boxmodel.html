@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BOX MODEL</title>
+  <style>
+    #div1 {
+      width: 231px;
+      height: 231px;
+      padding: 20px;
+      background-color: aqua;
+      border: 2px black solid; /* 👈 this keeps padding inside the total width/height */
+       
+     margin: 20px 40px;
+    }
+    .card{
+      width: 200px;
+      padding: 10px;
+      border: 5px solid black;
+      box-sizing: border-box;
+    }
+
+  </style>
+</head>
+<body>
+  <h1>THIS IS THE BOX MODEL</h1>
+  <div class="card">WALEED</div>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit esse, consequatur veniam veritatis iure ut ullam enim obcaecati, consequuntur aut nostrum aperiam magni hic laborum recusandae unde eius mollitia voluptates.</p>
+
+  <div id="div1">
+    This is div1 (width, height & padding working correctly)
+  </div>
+</body>
+</html>
